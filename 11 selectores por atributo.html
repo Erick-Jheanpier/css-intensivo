@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SELECTROES POR ATRIBUTO</title>
+</head>
+<style>
+/*selectores por atributo []*/
+input[type='number']{
+    background: red;
+}
+
+a[href="www.google.com"]{
+    color:red
+}
+
+/*que contengan una palabra*/
+a[href*='udemy']{
+    color:violet
+}
+
+/*que comiencen por una palabra*/
+a[href^='http']{
+    color:blue
+}
+
+/*estilos que terminan por una extension */
+a[href$='.pdf']{
+    color:yellow
+}
+</style>
+<body>
+    <input type="text">
+    <input type="number">
+    <input type="text">
+    <input type="text">
+    <input type="email">
+
+    <a href="www.google.com">Google.com</a>
+    <a href="www.udemy.com">udemy.com</a>
+    <a href="www.udemy.es">udemy.es</a><a href="http://www.udemy.com">udemy.com</a>
+    <a href="archivo.pdf">descargar</a>
+</body>
+</html>

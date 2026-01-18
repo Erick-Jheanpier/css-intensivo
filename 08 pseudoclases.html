@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PSEUDOCLASE</title>
+    <style>
+
+        /* enlace no visitado*/
+        a:link{
+            color: orange;
+        }
+        /*enlace visitado*/
+        a:visited{
+            color:violet
+        }
+
+        /*INPUT SELECCIONADO */
+        input:focus{
+            background:red
+        }
+
+        /*pasar cursor encima de mis elementos*/
+        a:hover{
+            color:red;
+            font-size: 30px;
+        }
+
+        /*pesudoclase de negacion*/
+        p:not(.este_no){
+            color: blue;
+        }
+
+    </style>
+</head>
+<body>
+    <h1>PSEUDOCLASE</h1>
+    <a href="#">este es un link</a>
+    <input type="text">
+    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Itaque magnam odit vitae expedita saepe obcaecati id inventore eaque maxime facilis. Doloremque atque debitis autem ipsa quas cumque expedita aut quam.</p>
+    <p class="este_no">Lorem ipsum dolor sit amet consectetur adipisicing elit. Facilis a rem adipisci repellendus reiciendis, repellat, similique nemo sit est, debitis maiores corporis laudantium dignissimos! Aliquam ipsa distinctio in eius odit!</p>
+    <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Officiis, nostrum suscipit praesentium omnis accusantium officia expedita culpa, nihil, a neque ut. Natus repudiandae eius consequuntur libero, dolor minus quaerat iusto!</p>
+</body>
+</html>

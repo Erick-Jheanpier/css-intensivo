@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>pseudoclase avanzada</title>
+    <style>
+        /*accediente al primer elemento p*/
+        p:first-child{ 
+            color: blue;
+        }
+
+        /*accediente al uiltimo elemento p*/
+        p:last-child{
+            color:red;
+        }
+
+        /*accediendo a cualquier elemeto*/
+        p:nth-child(2){
+            color:turquoise
+        }
+
+        p:nth-last-child(2){ /*toma de abajo hacia arriba en posicion 2*/
+            color:violet 
+        }
+
+        /*llamando elementos pares*/
+        p:nth-child(2n){
+            color:orange
+        }
+
+        /*elementos impares*/
+        p:nth-child(3n){ /*tambien se usa para cada posicion por ejemplo si fuera 4n seria por cada 4 elemetos etc*/
+            color:yellow
+        }
+    </style>
+</head>
+<body>
+    <div class="contenedor">
+        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Animi illo odio a suscipit fugit accusamus, quas itaque error quos ipsa, fuga, explicabo culpa! Explicabo eius quam distinctio ab hic molestias!</p>
+        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Animi illo odio a suscipit fugit accusamus, quas itaque error quos ipsa, fuga, explicabo culpa! Explicabo eius quam distinctio ab hic molestias!</p>
+        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Animi illo odio a suscipit fugit accusamus, quas itaque error quos ipsa, fuga, explicabo culpa! Explicabo eius quam distinctio ab hic molestias!</p>
+        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Animi illo odio a suscipit fugit accusamus, quas itaque error quos ipsa, fuga, explicabo culpa! Explicabo eius quam distinctio ab hic molestias!</p>
+    </div>
+</body>
+</html>

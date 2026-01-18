@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>practicando el sticky</title>
+  </head>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    .contenedor {
+      width: 100%;
+      position: relative;
+    }
+    section {
+      position: sticky;
+      top: 0;
+      width: 100%;
+      height: 100vh;
+      background-size: cover !important; 
+      background-position: center center !important;
+    }
+    section:nth-child(1) {
+      background: url(images/amaryllis-9976214_1280.jpg);
+    }
+    section:nth-child(2) {
+      background: url(images/animal-9996188_1280.jpg);
+    }
+    section:nth-child(3) {
+      background: url(images/chicken-10007444_1280.jpg);
+    }
+    section:nth-child(4) {
+      background: url(images/macro-9949569_1280.jpg);
+    }
+    section:nth-child(5) {
+      background: url(images/spider-10004800_1280.jpg);
+    }
+  </style>
+  <body>
+    <div class="container">
+      <section></section>
+      <section></section>
+      <section></section>
+      <section></section>
+      <section></section>
+    </div>
+  </body>
+</html>

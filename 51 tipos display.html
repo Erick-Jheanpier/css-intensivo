@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>despliegues</title>
+</head>
+<style>
+    div{
+        width: 200px;
+        height: 200px;
+        background: turquoise;
+        margin: 10px;
+        border:1px solid black;
+        /*block->por defecto se aplica en vertical*/
+        display: block;
+        /*en linea horizontal ignora width y height*/
+        display: inline;
+        /*en linea horizontal no ignora width ni height*/
+        display: inline-block;
+        /*actua como lista*/
+        display: list-item;
+        /*actua como comportamiento de una tabla es el comportamiento de etiquetas como th o td*/
+        display: table-cell;
+        /*actua como la fila de una tabla es el comportamiento de etiquetas como tr*/
+        display: table-row;
+        /*ocultar*/
+        display: none; /*no muestra el espacio es como no existiera*/
+        visibility: hidden;/* muestra el espacio pero no se ve el elemento*/
+    }
+</style>
+<body>
+    <div>elemento 1</div>
+    <div>elemento 2</div>
+    <div>elemento 3</div>
+</body>
+</html>

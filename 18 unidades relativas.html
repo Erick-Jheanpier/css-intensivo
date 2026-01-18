@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>unidades relatvas</title>
+</head>
+<style>
+    :root{
+        font-size: 50px; /*asiganmos un tamaño al conetendor abuelo de todo*/
+    }
+    body{
+        font-size: 20px;
+    }
+    h1{
+        /*REM*/
+        font-size: 3rem; /*como designaste en root(abuelo) un valor por defecto multiplica 3*50 donde equivale a 150px*/
+        /*EM*/
+        font-size: 2em; /**como designaste en body(padre) un valor por defecto multiplica 2*20 donde equivale a 40px*/
+        /*EX*/
+        font-size: 1ex; /*toma por defecto la mitad de 16px*/
+        /*CH*/
+        font-size: 1ch; /*saca el ancho de un 0 disponible*/
+    }
+    div{
+        background: blue;
+        /*porcentaje es relativo a un contenedor y que sea adaptable a las palnatallas*/
+        width: 50%;
+        height: 200px;
+    }
+</style>
+<body>
+    <h1>hola mundo</h1>
+</body>
+</html>

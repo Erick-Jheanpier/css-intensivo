@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>fundamentos de flexbox</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<style>
+    .flex-container{
+        /*aplicar flexbox*/
+        display: flex;
+        /*direcciones*/
+        flex-direction: row; /*valor x defecto*/
+        /*
+            flex-direction:row-reverse
+            flex-direction:column
+            flex-direction:column-reverse
+        */
+        /*desborde*/
+        flex-wrap: nowrap; /**por defecto/
+        /*
+        flex-wrap:wrap;
+        flex-wrap:wrap-reverse
+        */
+        /*atajo*/
+        flex-flow: row wrap;
+        /*alineacion multilinea*/
+        align-content: center;
+        align-content: flex-start;
+        align-content: flex-end;
+        align-content: space-around;
+        align-content: space-between;
+    }
+</style>
+<body>
+    <div class="flex-container">
+        <div class="items">1</div>
+        <div class="items">2</div>
+        <div class="items">3</div>
+        <div class="items">4</div>
+        <div class="items">5</div>
+        <div class="items">6</div>
+        <div class="items">7</div>
+        <div class="items">8</div>
+        <div class="items">9</div>
+        <div class="items">10</div>
+        <div class="items">11</div>
+        <div class="items">12</div>
+    </div>
+</body>
+</html>

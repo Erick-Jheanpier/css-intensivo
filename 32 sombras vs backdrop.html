@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>sombra vs backdrop</title>
+</head>
+<style>
+    body{
+        background: #187ef3;
+        text-align: center;
+    }
+
+    img{
+        margin: 100px 20px;
+    }
+
+    .logo{
+        box-shadow: 0 0 15px 10px #fff;
+    }
+
+    .logo2{
+        filter: drop-shadow(0 0 15px #fff);
+    }
+</style>
+<body>
+    <img src="images/image3.png" alt="" class="logo">
+    <img src="images/image4.png" alt="" class="logo2">
+</body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    body{
+        perspective: 700px;
+        perspective-origin: center;
+    }
+    .box{
+        margin: 150px auto;
+        width: 300px;
+        height: 300px;
+        background: lightgreen;
+        transition: all 5s;
+        /*transformaciones en 3d*/
+        /*rotate*/
+        transform:rotateX(50deg);
+        transform:rotateY(50deg);
+        transform:rotateZ(50deg);
+        transform: rotate3d(1,1,0,70deg);
+        /*transladar*/
+        transform: translateZ(30px);
+        transform:translate3d(100px,100px,100px) ;
+        /*scale*/
+        transform: scaleZ(2);
+    }
+</style>
+<body>
+    <div class="box"></div>
+</body>
+</html>

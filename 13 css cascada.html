@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>css cascada</title>
+</head>
+<style>
+    /*toma todos los elementos de arriba a abajo donde mayor importancia es el de abajo*/
+    /*toma los elemetos mas especificos*/
+    /*se puede romper la regla con !IMPORTANT*/
+    p{
+        color:blue !important
+    }
+
+    p .especifico{
+        color:red
+    }
+</style>
+<body>
+    <!--forma 1-->
+    <h1>toma todos los elementos de arriba a abajo donde mayor importancia es el de abajo</h1>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolor sapiente nihil atque sit, recusandae dolore eos tempore reiciendis dicta voluptate magnam, libero, assumenda asperiores fugiat expedita debitis ducimus maxime quas?</p>
+    <!--forma 2-->
+    <h1>toma los elemetos mas especificos</h1>
+    <p class="especifico">Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolor sapiente nihil atque sit, recusandae dolore eos tempore reiciendis dicta voluptate magnam, libero, assumenda asperiores fugiat expedita debitis ducimus maxime quas?</p>
+    <!--forma 3-->
+    <h1>se puede romper la regla con !IMPORTANT</h1>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolor sapiente nihil atque sit, recusandae dolore eos tempore reiciendis dicta voluptate magnam, libero, assumenda asperiores fugiat expedita debitis ducimus maxime quas?</p>
+</body>
+</html>

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>background blend mode</title>
+  </head>
+  <style>
+    *{
+      margin: 0;
+      padding: 0;
+    }
+
+    div{
+        width: 100%;
+        height: 100vh;
+        background: url(images/cara.jpg), url(images/letras.jpg);
+        background-size: contain;
+        background-position: center center;
+        background-blend-mode: multiply;
+    }
+  </style>
+  <body>
+    <div></div>
+  </body>
+</html>

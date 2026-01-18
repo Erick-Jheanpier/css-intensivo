@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SELECTORES HERMANOS</title>
+    <style>
+        /*hermanos generales*/
+        .articulo h1 ~ span{ /*accede a los arciulos cuyos hermanos del h1 sean span*/
+            color: blue;
+        }
+
+        /*hermano adyacente*/
+        .articulo h1 + span{ /*se le aplica solo al que esta al lado */
+            color:red
+        }
+    </style>
+  </head>
+
+  <body>
+    <div class="conetenedor">
+      <div class="contenido">
+        <div class="articulo">
+          <h1>hola mundo</h1>
+          <p>
+            Lorem ipsum dolor sit, amet consectetur adipisicing elit.
+            Repellendus consectetur, dolor commodi adipisci ipsum tempora eos
+            nam dolore possimus perferendis aliquid nulla natus eum quis ut
+            iusto doloremque aspernatur eaque?
+          </p>
+          <span>hola mundo</span>
+        </div>
+
+        <div class="articulo">
+          <h1>hola mundo</h1>
+          <span>
+            Lorem ipsum dolor sit, amet consectetur adipisicing elit.
+            Repellendus consectetur, dolor commodi adipisci ipsum tempora eos
+            nam dolore possimus perferendis aliquid nulla natus eum quis ut
+            iusto doloremque aspernatur eaque?
+          </span>
+          <span>hola mundo</span>
+        </div>
+
+        <div class="articulo">
+          <h1>hola mundo</h1>
+          <p>
+            Lorem ipsum dolor sit, amet consectetur adipisicing elit.
+            Repellendus consectetur, dolor commodi adipisci ipsum tempora eos
+            nam dolore possimus perferendis aliquid nulla natus eum quis ut
+            iusto doloremque aspernatur eaque?
+          </p>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

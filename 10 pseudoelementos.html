@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>pseudoelementos</title>
+    <style>
+        /*los pseudoelemetos se aPLICA ::*/
+        span::before{
+            content: '-';
+            font-size: 30px;
+        }
+
+        span::after{
+            content: 'hola mundo';
+            color: blue;
+        }
+
+        /*editor de texto*/
+        p::first-letter{
+            font-size: 30px;
+            color:blue
+        }
+
+        p::first-line{
+            color:red
+        }
+
+        /*listas*/
+        ul li::marker{
+            color:orange
+        }
+
+        /*placeholder*/
+        input::placeholder{
+             color:blue
+        }
+        
+    </style>
+</head>
+<body>
+    <span></span>
+    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Architecto quidem sed quisquam nihil nesciunt accusantium recusandae mollitia amet voluptas, quaerat soluta nobis veniam voluptatem iste assumenda laudantium, magni a dignissimos!</p>
+    <ul><li>elemento 1</li></ul>
+    <ul><li>elemento 2</li></ul>
+    <ul><li>elemento 3</li></ul>
+    <input type="text" placeholder="nombre">
+</body>
+</html>

@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Transformaciones con efecto 3D</title>
+
+    <!-- Google Fonts (Roboto) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Roboto', sans-serif;
+        }
+
+        body {
+            background: #03f46f;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+        }
+
+        .box {
+            position: relative;
+            width: 500px;
+            height: 400px;
+            perspective: 2000px;
+            transform-style: preserve-3d;
+            transition: 0.5s;
+        }
+
+        .box::before,
+        .box::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            pointer-events: none;
+        }
+
+        .box::before {
+            border-top: 20px solid #fff;
+            border-left: 20px solid #fff;
+        }
+
+        .box::after {
+            border-right: 20px solid #fff;
+            border-bottom: 20px solid #fff;
+        }
+
+        .box:hover {
+            transform: rotateY(-30deg) skewY(2deg);
+        }
+
+        .text {
+            position: absolute;
+            top: 30px;
+            left: -30px;
+            width: calc(100% + 60px);
+            height: calc(100% - 60px);
+            background: #262626;
+            transform-style: preserve-3d;
+            transition: 0.5s;
+        }
+
+        .box:hover .text {
+            transform: rotateY(30deg) skewY(-2deg);
+        }
+
+        .text div {
+            position: absolute;
+            top: 50%;
+            width: 100%;
+            transform: translateY(-50%);
+            padding: 40px 80px;
+            text-align: center;
+        }
+
+        .text h1 {
+            color: #fff;
+            text-transform: uppercase;
+            margin-bottom: 10px;
+        }
+
+        .text p {
+            color: #fff;
+            font-size: 18px;
+        }
+
+        i {
+            width: 80px;
+            height: 80px;
+            background: #fff;
+            color: #262626;
+            text-align: center;
+            line-height: 80px;
+            font-size: 40px;
+        }
+
+        .fa1 {
+            position: absolute;
+            top: 0;
+            left: 0;
+        }
+
+        .fa2 {
+            position: absolute;
+            bottom: 0;
+            right: 0;
+            z-index: 2;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="box">
+        <i class="fa2 fa-solid fa-quote-right"></i>
+
+        <div class="text">
+            <i class="fa1 fa-solid fa-quote-left"></i>
+
+            <div>
+                <h1>Nota del día</h1>
+                <p>
+                    "El diseño no es solo lo que se ve y se siente.
+                    El diseño es cómo funciona."
+                </p>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

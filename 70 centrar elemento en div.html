@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>truco para centrar un elemento con un div</title>
+</head>
+<style>
+    div{
+        position: relative;
+        background: crimson;
+        color: #fff;
+        width: 500px;
+        height: 500px;
+    }
+    h1{
+        /*primera forma de centrar*/
+        text-align: center;
+        line-height: 500px;
+        /*segunda forma de centrar*/
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%,-50%);
+        /*tercera forma*/
+        margin: auto;
+    }
+</style>
+<body>
+    <div>
+        <h1>hola mundo</h1>
+    </div>
+</body>
+</html>

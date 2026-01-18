@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>cards con transformaciones</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body{
+            background: #30bfa5;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .box{
+            position: relative;
+            width: 360px;
+            height: 640px;
+            transform: rotate(-30deg) skew(25deg) scale(0.6);
+        }
+
+        .layer{
+            position: absolute;
+            inset: 0;
+            background: #222;
+            transition: 0.5s;
+        }
+
+        .layer:nth-child(1){ opacity: 0.4; }
+        .layer:nth-child(2){ opacity: 0.6; }
+        .layer:nth-child(3){ opacity: 0.8; }
+        .layer:nth-child(4){ opacity: 1; }
+
+        .box:hover .layer:nth-child(1){
+            transform: translate(40px,-40px);
+            opacity: .8;
+        }
+
+        .box:hover .layer:nth-child(2){
+            transform: translate(80px,-80px);
+            opacity: .6;
+        }
+
+        .box:hover .layer:nth-child(3){
+            transform: translate(120px,-120px);
+            opacity: .8;
+        }
+
+        .box:hover .layer:nth-child(4){
+            transform: translate(160px,-160px);
+            opacity: .10;
+        }
+    </style>
+</head>
+<body>
+    <div class="box">
+        <div class="layer"></div>
+        <div class="layer"></div>
+        <div class="layer"></div>
+        <div class="layer"></div>
+    </div>
+</body>
+</html>

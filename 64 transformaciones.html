@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    div{
+        width: 200px;
+        height: 200px;
+        margin: 50px;
+        display: inline-block;
+        transition: .5s;
+    }
+    /*mover o trasladar*/
+    #trasladar{
+        background: #ed561a;
+        transform: translateX(200px);
+        transform: translateY(-200px);
+        transform:translate(0, 200px)
+    }
+    /*aumentar tamaño*/
+    #escalar{
+        background: #8c00dd;
+        
+    }
+    #escalar:hover{
+        transform:scale(1.5)
+    }
+    /*girar o rotar elementos*/
+    #rotar{
+        background: #1aef9d;
+    }
+    #rotar:hover{
+        transform:rotate(150deg)
+    }
+    /*deformar elementos*/
+    #deformar{
+        background: #8bd130;
+    }
+    #deformar:hover{
+        transform: skew(50deg);
+    }
+</style>
+<body>
+    <div id="trasladar"></div>
+    <div id="escalar"></div>
+    <div id="rotar"></div>
+    <div id="deformar"></div>
+</body>
+</html>

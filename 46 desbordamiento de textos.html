@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>desbordamiento de textos</title>
+</head>
+<style>
+    h1{
+        width: 300px;
+        /*primera forma*/
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+    }
+    h2{
+        width: 300px;
+        /*segunda forma*/
+        display: -webkit-box;
+        -webkit-box-orient: vertical;
+        -webkit-line-clamp: 4;
+        overflow: hidden;
+    }
+</style>
+<body>
+    <h1>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ipsa atque iste enim at labore numquam architecto aliquam maiores libero quidem, eligendi laudantium sunt vitae minus non tempora obcaecati pariatur. Nesciunt.</h1>
+    <h2>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ea sed voluptatum odit commodi maiores tempora, animi ipsam labore doloribus earum repellendus minus velit. Cum placeat doloremque tempora, est omnis repellat.</h2>
+</body>
+</html>

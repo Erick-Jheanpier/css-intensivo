@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>flex shrink, flex basis, flex grow</title>
+    <link rel="stylesheet" href="estilos.css" />
+  </head>
+  <style>
+    .flex-container {
+      display: flex;
+    }
+    .items:nth-child(1) {
+      background: #21aef0;
+      flex-grow: 10; /*cuando haces la pantalla mas grande crece*/
+    }
+    .items:nth-child(2) {
+      background: #21f032;
+      order: 4;
+      flex-shrink: 10;/*cuando haces la pantalla mas pequeño decrece*/
+      
+    }
+    .items:nth-child(3) {
+      background: #f08521;
+      order: 0;
+      flex-basis: 200px;
+    }
+    .items:nth-child(4) {
+      background: #f02182;
+      order: 1;
+      /*atajo grow shrik basis*/
+      flex: 10 5 200px;
+    }
+  </style>
+  <body>
+    <div class="flex-container">
+        <div class="items">1</div>
+        <div class="items">2</div>
+        <div class="items">3</div>
+        <div class="items">4</div>
+    </div>
+  </body>
+</html>

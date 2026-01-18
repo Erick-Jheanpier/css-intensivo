@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>animaciones</title>
+</head>
+<style>
+    /*paso 1 propiedades de animaciones
+    animation-name          ->nombre a la animacion
+    animation-duration       ->duracion
+    animation-timing-function ->movimiento
+    animation-delay           ->retraso
+    animation-iteracion-count ->cantidad de veces que se repite
+    animation-direction        ->direccion
+    animation-fill-mode       ->que mostrara cuando termine
+    animation-play-state      ->estado de reproduccion
+    */
+    div{
+        width: 200px;
+        height: 200px;
+        background: gray;
+        margin: 50px 0;
+        /*propiedades de mi animacion*/
+        animation-name: changeColor;
+        animation-duration: 5s;
+        animation-timing-function: linear;
+        animation-delay: .5s;
+        animation-iteration-count: 3;
+        -o-animation-direction: normal;
+        animation-fill-mode: forwards;
+        animation-play-state: running;
+        /*metodo simplificad0*/
+        animation:changeColor 5s linear infinite alternate running
+    }
+    /*paso 2 crear la animacion*/
+    @keyframes changeColor{
+        0%{
+            transform: translateY(0);
+            background: blue;
+        }
+        50%{
+            transform: translateX(700px);
+            background: orange;
+        }
+        100%{
+            transform: 100px;
+            background: rgb(0, 0, 0);
+        }
+    }
+
+    
+</style>
+<body>
+    <div></div>
+</body>
+</html>

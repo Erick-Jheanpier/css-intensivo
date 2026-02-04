@@ -3,15 +3,18 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>metodologia BEM</title>
-    <style>
-        /*
-        B->BLOQUE
-        E->ELEMENTO
-        M->MODIFICADOR
-        */
+    <title>Metodología BEM</title>
 
-        /*block*/
+    <style>
+      /*
+        B -> Bloque
+        E -> Elemento
+        M -> Modificador
+      */
+
+      /* =====================
+         BLOQUE
+      ====================== */
       .box {
         width: 200px;
         background: lightskyblue;
@@ -19,52 +22,63 @@
         margin: 20px;
       }
 
-      /*element*/
+      /* =====================
+         ELEMENTO
+      ====================== */
       .box__btn {
         width: 100px;
         height: 40px;
         background: rgb(2, 68, 153);
         border: none;
         color: #fff;
+        cursor: pointer;
       }
 
-      /*modificador*/
-
-      .box--bgred{
+      /* =====================
+         MODIFICADOR DEL BLOQUE
+      ====================== */
+      .box--bgred {
         background: red;
       }
 
-      .box--btnbgred{
+      /* =====================
+         MODIFICADOR DEL ELEMENTO
+      ====================== */
+      .box__btn--bgred {
         background: rgb(119, 22, 22);
       }
     </style>
   </head>
+
   <body>
+    <!-- BLOQUE NORMAL -->
     <div class="box">
       <p>
         Lorem ipsum dolor sit amet consectetur adipisicing elit. Ut unde est
         debitis nihil totam error perferendis qui sed soluta ex minus sequi
         dicta repudiandae, deleniti architecto eos magni sint amet.
       </p>
-      <button class="box__btn">click aqui</button>
+      <button class="box__btn">Click aquí</button>
     </div>
 
+    <!-- BLOQUE NORMAL -->
     <div class="box">
       <p>
         Lorem ipsum dolor sit amet consectetur adipisicing elit. Ut unde est
         debitis nihil totam error perferendis qui sed soluta ex minus sequi
         dicta repudiandae, deleniti architecto eos magni sint amet.
       </p>
-      <button class="box__btn">click aqui</button>
+      <button class="box__btn">Click aquí</button>
     </div>
 
+    <!-- BLOQUE MODIFICADO -->
     <section class="box box--bgred">
       <p>
         Lorem ipsum dolor sit amet consectetur adipisicing elit. Ut unde est
         debitis nihil totam error perferendis qui sed soluta ex minus sequi
         dicta repudiandae, deleniti architecto eos magni sint amet.
       </p>
-      <button class="box__btn box--bgred box--btnbgred">click aqui</button>
+      <button class="box__btn box__btn--bgred">Click aquí</button>
     </section>
   </body>
 </html>

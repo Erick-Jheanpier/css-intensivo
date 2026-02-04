@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>fundamentos de los grid</title>
+    <link rel="stylesheet" href="estilos.css">
+    <style>
+        /*paso 1: display grid*/
+        .grid{
+            display: grid;
+            /*paso 2 definir filas y columnas*/
+            grid-template-columns: 1fr 3fr 1fr;
+            grid-template-rows: 1fr 3fr 1fr;
+            /*paso 3 abreviado filas y columnas en una linea de codigo opcional*/
+            grid-template: 1fr 3fr 1fr/1fr 3fr 1fr;
+            /*paso 4 establecer separacion opcional*/
+            gap:50px
+        }
+    </style>
+</head>
+<body>
+    <div class="grid">
+        <div class="div">1</div>
+        <div class="div">2</div>
+        <div class="div">3</div>
+        <div class="div">4</div>
+        <div class="div">5</div>
+        <div class="div">6</div>
+        <div class="div">7</div>
+        <div class="div">8</div>
+        <div class="div">9</div>
+        <div class="div">10</div>
+        <div class="div">11</div>
+        <div class="div">12</div>
+    </div>
+</body>
+</html>

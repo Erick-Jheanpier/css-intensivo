@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>funciones con grid</title>
+    <link rel="stylesheet" href="estilos.css">
+    <style>
+        .grid{
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+            grid-template-rows: 200px 200px 200px 200px 200px;
+            gap: 20px;
+            /*la funcion repeaat*/
+            grid-template-columns: repeat(5,1fr); /*la primera posicvion es la cantidad de veces y la segunda posicion el valoqr que va a tomar*/
+            grid-template-rows: repeat(4,200px);
+            /*la funcion minmax*/
+            grid-template-columns: minmax(150px,800px) 1fr 1fr; /*pones el macimo y luego el tamaño minimo*/
+
+        }
+    </style>
+</head>
+<body>
+    <div class="grid">1</div>
+    <div class="grid">2</div>
+    <div class="grid">3</div>
+    <div class="grid">4</div>
+    <div class="grid">5</div>
+    <div class="grid">6</div>
+    <div class="grid">7</div>
+    <div class="grid">8</div>
+    <div class="grid">9</div>
+    <div class="grid">10</div>
+    <div class="grid">11</div>
+    <div class="grid">12</div>
+</body>
+</html>

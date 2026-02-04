@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>centrar un div parte 3</title>
+</head>
+<style>
+    .container{
+        width: 500px;
+        height: 500px;
+        background: crimson;
+        margin: 50px auto;
+        /*metodo 1 flexbox*/
+        display:flex;
+        justify-content: center;
+        align-items:center;
+        /*metodo 2 grid*/
+        display:grid;
+        justify-content: center;
+        align-items:center;
+        /*metodo 3 grid*/
+        display:grid;
+        place-items:center;
+    }
+    .container div{
+        width: 100px;
+        height: 100px;
+        background: #222;
+    }
+</style>
+<body>
+    <div class="container">
+        <div></div>
+    </div>
+</body>
+</html>
